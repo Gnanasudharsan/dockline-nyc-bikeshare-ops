@@ -200,7 +200,7 @@ services:
   # Cube Core: the only place metrics are defined (semantic/model). REST API on 4000,
   # Postgres-compatible SQL API on 15432 (Grafana's metrics datasource).
   cube:
-    image: cubejs/cube:v1.8.20
+    image: cubejs/cube:v1.8.35
     restart: unless-stopped
     environment:
       CUBEJS_DB_TYPE: postgres
