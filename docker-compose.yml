@@ -245,7 +245,7 @@ services:
 
   # Grafana OSS, provisioned entirely from grafana/ (datasources, dashboards, alerts).
   grafana:
-    image: grafana/grafana:13.2.5
+    image: grafana/grafana:13.3.2
     restart: unless-stopped
     environment:
       GF_SECURITY_ADMIN_USER: ${GRAFANA_ADMIN_USER:-admin}
